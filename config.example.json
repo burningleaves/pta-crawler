@@ -1,0 +1,11 @@
+{
+  "account": "",
+  "password": "",
+  "start_date": "",
+  "end_date": "",
+  "only_done": true,
+  "problem_set_keyword": "",
+  "request_interval": 2.0,
+  "chromedriver_path": "",
+  "urls": []
+}

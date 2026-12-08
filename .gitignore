@@ -1,0 +1,18 @@
+# Local configuration and credentials
+/config.json
+/config.json.*
+.env
+.env.*
+
+# Local datasets and generated results
+/dataSql/
+/exports/
+/screenshots/
+
+# Python environments, caches and local browser driver
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+/chromedriver
+/chromedriver.exe
