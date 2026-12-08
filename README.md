@@ -57,3 +57,7 @@ screenshots/2025-01-01_to_all/
 Markdown 通过相对路径引用 `assets/` 中的截图，移动时请一起保留。PDF 可单独打开。题目正文以截图形式保存。
 
 `config.json` 和下载结果均由 Git 忽略。请仅下载自己有权访问的内容，分享导出文件前请确认题目内容和页面中可能出现的账号信息可以公开。
+
+## 想法来源
+
+本项目的想法参考了 [youshouldkm 的 CSDN 文章](https://blog.csdn.net/youshouldkm/article/details/156238843)。
